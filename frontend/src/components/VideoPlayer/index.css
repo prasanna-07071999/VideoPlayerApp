@@ -1,0 +1,26 @@
+
+.video-canvas {
+  display: block;
+  width: 640px;
+  height: 480px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  background-color: #000;
+}
+
+@media only screen and (max-width: 768px) {
+  .video-canvas {
+    width: 90vw;       
+    height: auto;     
+    max-width: 100%;   
+  }
+}
+
+
+@media only screen and (max-width: 480px) {
+  .video-canvas {
+    width: 100%;     
+    height: auto;     
+  }
+}
+

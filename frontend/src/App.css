@@ -1,0 +1,207 @@
+/* Base styles */
+.app-container {
+  padding: 20px;
+  width: 1400px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #c9d6eb;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  border-radius: 12px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  color: #2c3e50;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.video-wrapper {
+  position: relative;
+  display: block;
+  margin: 0 auto;
+  width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  overflow: hidden;
+  background: black;
+}
+
+.video-canvas {
+  display: block;
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+.overlay-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 640px;
+  height: 480px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+}
+
+.overlay-container > * {
+  width: 150%;
+  height: 150%;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.6);
+}
+
+
+.controls-section {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.add-overlay-button {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.add-overlay-button button {
+  cursor: pointer;
+  padding: 12px 30px;
+  border: none;
+  background-color: #3f51b5;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 12px rgba(63,81,181,0.4);
+}
+
+.add-overlay-button button:hover {
+  background-color: #303f9f;
+  box-shadow: 0 6px 18px rgba(48,63,159,0.6);
+}
+
+.loading-message,
+.error-message {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 1.1rem;
+}
+
+.error-message {
+  color: #e74c3c;
+  font-weight: 700;
+}
+
+/* OverlayList scrollbar for long lists */
+.overlay-list {
+  max-height: 220px;
+  overflow-y: auto;
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.list-container {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.overlay-item {
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  background: #f0f4ff;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  color: #34495e;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.overlay-item:hover {
+  background-color: #dbe6ff;
+}
+
+.overlay-item button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: white;
+  background-color: #607d8b;
+  transition: background-color 0.3s ease;
+}
+
+.overlay-item button:hover {
+  background-color: #455a64;
+}
+
+/* Responsive Media Queries */
+
+@media only screen and (max-width: 720px) {
+  .app-container {
+    max-width: 95vw;
+    padding: 15px;
+  }
+
+  .app-header {
+    font-size: 1.5rem;
+  }
+
+  .video-wrapper {
+    width: 100%;
+  }
+
+  .overlay-container {
+    width: 100%;
+    height: auto;
+  }
+
+  .overlay-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .overlay-item button {
+    margin: 6px 6px 0 0;
+  }
+
+  .controls-section {
+    gap: 15px;
+  }
+
+  .add-overlay-button button {
+    padding: 10px 24px;
+    font-size: 0.9rem;
+  }
+}
+
+@media only screen and (max-width: 400px) {
+  .app-header {
+    font-size: 1.3rem;
+  }
+
+  .add-overlay-button button {
+    padding: 8px 20px;
+    font-size: 0.85rem;
+  }
+
+  .overlay-item {
+    font-size: 0.9rem;
+  }
+}

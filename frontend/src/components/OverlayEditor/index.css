@@ -1,0 +1,129 @@
+/* Container form */
+.overlay-editor {
+  background-color: #fff;
+  width: 450px;
+  margin: 0 auto;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+}
+
+/* Heading */
+.new-edit-heading {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* Label styling */
+.label-text {
+  display: block;
+  font-weight: 600;
+  color: #34495e;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+/* Input & Select styling */
+.overlay-editor input[type="text"],
+.overlay-editor input[type="number"],
+.overlay-editor select {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1.8px solid #d1d9e6;
+  margin-bottom: 16px;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.overlay-editor input[type="text"]:focus,
+.overlay-editor input[type="number"]:focus,
+.overlay-editor select:focus {
+  outline: none;
+  border-color: #3f51b5;
+  box-shadow: 0 0 6px rgba(63, 81, 181, 0.4);
+}
+
+/* Option in select */
+.text-option {
+  font-size: 14px;
+}
+
+/* Buttons container */
+.save-cancel-button-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* Save button */
+.new-edit-save-button {
+  flex: 1;
+  padding: 12px 0;
+  background-color: #3f51b5;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.new-edit-save-button:hover {
+  background-color: #303f9f;
+}
+
+/* Cancel button */
+.new-edit-cancel-button {
+  flex: 1;
+  padding: 12px 0;
+  background-color: #e0e0e0;
+  color: #4a4a4a;
+  font-weight: 600;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.new-edit-cancel-button:hover {
+  background-color: #cfcfcf;
+}
+
+/* Responsive styling */
+
+@media only screen and (max-width: 480px) {
+  .overlay-editor {
+    padding: 20px 20px;
+    max-width: 100%;
+  }
+
+  .new-edit-heading {
+    font-size: 20px;
+  }
+
+  .save-cancel-button-container {
+    flex-direction: column;
+  }
+
+  .new-edit-save-button,
+  .new-edit-cancel-button {
+    flex: none;
+    width: 100%;
+    padding: 10px 0;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .new-edit-cancel-button {
+    margin-bottom: 0;
+  }
+}
+

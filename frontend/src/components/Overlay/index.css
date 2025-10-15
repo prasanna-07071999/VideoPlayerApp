@@ -1,0 +1,25 @@
+/* Container for overlay with dynamic width */
+.overlay-container {
+  display: inline-block;
+  position: relative;
+  width: auto; /* Will be controlled inline via style attribute */
+  max-width: 100%;
+  overflow: visible;
+}
+
+/* Responsive Image/Video Style */
+.overlay-container img,
+.overlay-container video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Additional responsiveness for small screens */
+@media only screen and (max-width: 768px) {
+  .overlay-container {
+    width: 90%; /* relative width for small screens */
+  }
+}

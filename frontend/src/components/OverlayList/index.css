@@ -1,0 +1,122 @@
+/* Container for overlay list */
+.overlay-list {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px 20px;
+  max-height: 280px;
+  overflow-y: auto;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title */
+.overlaylist-heading {
+  font-size: 22px;
+  margin-bottom: 12px;
+  font-weight: 700;
+  color: #34495e;
+  letter-spacing: 1.1px;
+}
+
+/* List container */
+.list-container {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Each overlay item styling */
+.overlay-item {
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  background-color: #f4f6fb;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  box-shadow: 0 2px 8px rgba(52, 73, 94, 0.06);
+}
+
+.overlay-item:hover {
+  background-color: #e0e8f8;
+}
+
+/* Text within each item */
+.span-option {
+  font-weight: 600;
+  color: #2c3e50;
+  max-width: 75%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Container for buttons */
+.button-container {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons styling */
+.edit-button {
+  background: #3f51b5;
+  color: white;
+  border: none;
+  padding: 7px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Responsive styles */
+@media only screen and (max-width: 720px) {
+  .overlay-list {
+    max-height: 200px;
+    padding: 12px 16px;
+  }
+
+  .overlaylist-heading {
+    font-size: 18px;
+  }
+
+  .overlay-item {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .span-option {
+    max-width: 100%;
+  }
+
+  .button-container {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .edit-button .delete-button {
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+}
+
+@media only screen and (max-width: 440px) {
+  .overlay-list {
+    max-height: 180px;
+    padding: 10px 14px;
+  }
+
+  .overlaylist-heading {
+    font-size: 16px;
+  }
+
+  .edit-button .delete-button {
+    padding: 5px 12px;
+    font-size: 12px;
+  }
+}
